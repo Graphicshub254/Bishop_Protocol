@@ -1,0 +1,53 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/home/bishop/projects"]
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+    },
+    "postgres-pro": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres",
+               "postgresql://postgres@localhost:5432/biasharasmart_dev"]
+    },
+    "aider-mcp": {
+      "command": "python3",
+      "args": ["/home/bishop/repos/aider_server.py"]
+    },
+    "bs-memory": {
+      "command": "python3",
+      "args": ["/home/bishop/repos/memory_server.py"]
+    },
+    "get-shit-done": {
+      "command": "node",
+      "args": ["/home/bishop/repos/get-shit-done/index.js"]
+    },
+    "n8n-mcp": {
+      "command": "node",
+      "args": ["/home/bishop/repos/n8n-mcp/index.js"],
+      "env": {
+        "N8N_URL": "http://localhost:5678",
+        "N8N_API_KEY": "REPLACE_WITH_YOUR_N8N_KEY"
+      }
+    },
+    "opentelemetry-mcp": {
+      "command": "opentelemetry-mcp",
+      "args": ["--backend", "jaeger", "--url", "http://localhost:16686"]
+    },
+    "google-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-google-search"],
+      "env": {
+        "GOOGLE_API_KEY": "REPLACE_WITH_YOUR_KEY",
+        "GOOGLE_SEARCH_ENGINE_ID": "REPLACE_WITH_YOUR_ID"
+      }
+    }
+  }
+}

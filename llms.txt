@@ -1,0 +1,27 @@
+# Bishop_Protocol
+
+A portable AI engineering operating system for rapid, high-quality product development.
+Clone this repo and run setup.sh to equip any AI CLI with engineering skills,
+MCP server configs, design patterns, and problem-solving frameworks.
+
+## Key Files
+- IDENTITY.md — Engineer identity, stack, active project
+- STYLE.md — Bishop Protocol design system (navy/mint/gold)
+- PHILOSOPHY.md — Engineering principles and anti-patterns
+- skills/ — Deep reference guides by domain
+- mcp-servers/ — MCP server configs and install scripts
+- pitfalls/ — Database of known problems and their fixes
+- templates/ — Session brief, checkpoint, commit templates
+- roadmaps/ — Product and AI engineering roadmaps
+
+## Primary Stack
+NestJS · Expo (React Native) · PostgreSQL · TypeScript · Docker · WSL2
+
+## Primary AI CLI
+Gemini CLI on Windows PowerShell with WSL2 Ubuntu execution layer
+
+## Design System
+Background: #0B1A2A (navy)
+Primary accent: #2AF598 (mint)
+Secondary accent: #D4AF37 (gold)
+Glass cards: rgba(15,34,55,0.92)
